@@ -1,6 +1,6 @@
 # NAVISTOW STOWAGE PLANNER – website
 
-Source of https://halildike00.github.io
+Source of https://navistowage.github.io
 
 Static site (HTML/CSS/JS) served by GitHub Pages.
 The Windows application is published in [halildike00/NAVISTOW-STOWAGE-PLANNER](https://github.com/halildike00/NAVISTOW-STOWAGE-PLANNER/releases).
